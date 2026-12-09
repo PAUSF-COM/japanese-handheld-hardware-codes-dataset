@@ -1,0 +1,162 @@
+[
+  {
+    "id": "dmg-01",
+    "model_code": "DMG-01",
+    "console_name": "Nintendo Game Boy (Original)",
+    "release_year_jp": 1989,
+    "screen_type": "Reflective 4-shade green STN LCD (No backlight)",
+    "power_source": "4x AA batteries / 6V DC center-negative",
+    "region_free": "Yes (100% Region-Free)",
+    "collector_highlight": "Classic brick chassis; check vertical screen line ribbon solder"
+  },
+  {
+    "id": "mgb-001",
+    "model_code": "MGB-001",
+    "console_name": "Nintendo Game Boy Pocket",
+    "release_year_jp": 1996,
+    "screen_type": "Crisp B&W high-contrast FSTN LCD (No backlight)",
+    "power_source": "2x AAA batteries / 3V DC center-negative (2.35x0.7mm)",
+    "region_free": "Yes (100% Region-Free)",
+    "collector_highlight": "Japan-exclusive launch colors & transparent skeleton models; early units lacked LED battery light"
+  },
+  {
+    "id": "mgb-101",
+    "model_code": "MGB-101",
+    "console_name": "Nintendo Game Boy Light (Japan Exclusive)",
+    "release_year_jp": 1998,
+    "screen_type": "Electroluminescent (EL) teal backlit B&W LCD",
+    "power_source": "2x AA batteries / 3V DC",
+    "region_free": "Yes (100% Region-Free)",
+    "collector_highlight": "NEVER released outside Japan! Collectible Gold, Silver, Astro Boy & Pikachu editions"
+  },
+  {
+    "id": "cgb-001",
+    "model_code": "CGB-001",
+    "console_name": "Nintendo Game Boy Color",
+    "release_year_jp": 1998,
+    "screen_type": "Reflective 56-color TFT LCD (No backlight)",
+    "power_source": "2x AA batteries / 3V DC center-positive",
+    "region_free": "Yes (100% Region-Free)",
+    "collector_highlight": "Includes Japan-exclusive Midnight Blue, Clear & Pokemon Center editions"
+  },
+  {
+    "id": "agb-001",
+    "model_code": "AGB-001",
+    "console_name": "Nintendo Game Boy Advance",
+    "release_year_jp": 2001,
+    "screen_type": "Reflective color TFT LCD (No backlight)",
+    "power_source": "2x AA batteries",
+    "region_free": "Yes (100% Region-Free)",
+    "collector_highlight": "Most ergonomic GBA; prime candidate for modern drop-in IPS screen mods"
+  },
+  {
+    "id": "ags-001",
+    "model_code": "AGS-001",
+    "console_name": "Nintendo Game Boy Advance SP (Frontlit)",
+    "release_year_jp": 2003,
+    "screen_type": "Frontlit color TFT LCD (toggle light on/off)",
+    "power_source": "Li-Ion 600mAh rechargeable + 5.2V proprietary jack",
+    "region_free": "Yes (100% Region-Free)",
+    "collector_highlight": "Clamshell hinge design; sunlight-readable frontlight"
+  },
+  {
+    "id": "ags-101",
+    "model_code": "AGS-101",
+    "console_name": "Nintendo Game Boy Advance SP (Backlit)",
+    "release_year_jp": 2005,
+    "screen_type": "Bright dual-level backlit LCD (rare outside US/EU; very rare in JP)",
+    "power_source": "Li-Ion rechargeable + 5.2V proprietary jack",
+    "region_free": "Yes (100% Region-Free)",
+    "collector_highlight": "Rare backlit variant (mostly NA/EU Pearl Blue, Pearl Pink, Graphite)"
+  },
+  {
+    "id": "oxy-001",
+    "model_code": "OXY-001",
+    "console_name": "Nintendo Game Boy Micro",
+    "release_year_jp": 2005,
+    "screen_type": "Ultra-sharp 2.0-inch backlit TFT LCD",
+    "power_source": "Internal Li-Ion + proprietary Micro charger",
+    "region_free": "Yes (GBA carts ONLY — no DMG/GBC)",
+    "collector_highlight": "Japan received exclusive Famicom 20th Anniversary (OXY-001) & Mother 3 red editions"
+  },
+  {
+    "id": "ntr-001",
+    "model_code": "NTR-001",
+    "console_name": "Nintendo DS (Original Phat)",
+    "release_year_jp": 2004,
+    "screen_type": "Dual 3-inch backlit TFT LCDs",
+    "power_source": "Internal Li-Ion + GBA SP / DS 5.2V charger",
+    "region_free": "Yes (DS + GBA slot)",
+    "collector_highlight": "Durable clamshell + full GBA slot flush support"
+  },
+  {
+    "id": "usg-001",
+    "model_code": "USG-001",
+    "console_name": "Nintendo DS Lite",
+    "release_year_jp": 2006,
+    "screen_type": "Dual bright 4-level backlit TFT LCDs",
+    "power_source": "Internal Li-Ion + USG-002 5.2V charger",
+    "region_free": "Yes (DS + GBA slot)",
+    "collector_highlight": "Best screen/price ratio for both DS & GBA libraries; English menu selectable"
+  },
+  {
+    "id": "hgg-3210",
+    "model_code": "HGG-3210",
+    "console_name": "Sega Game Gear JP",
+    "release_year_jp": 1990,
+    "screen_type": "Full-color 3.2-inch backlit passive matrix LCD (CCFL tube)",
+    "power_source": "6x AA batteries / 9V DC barrel PSU",
+    "region_free": "Yes (100% Region-Free)",
+    "collector_highlight": "Nearly ALL original units need electrolytic capacitor recap for crisp sound & screen brightness"
+  },
+  {
+    "id": "pi-tg6",
+    "model_code": "PI-TG6",
+    "console_name": "NEC PC Engine GT (TurboExpress)",
+    "release_year_jp": 1990,
+    "screen_type": "2.6-inch active-matrix backlit color TFT LCD",
+    "power_source": "6x AA batteries / 7V-9V DC center-negative",
+    "region_free": "Yes (all JP HuCards)",
+    "collector_highlight": "Luxury portable playing full home PC Engine HuCards; check SMD capacitor health"
+  },
+  {
+    "id": "neop-a1",
+    "model_code": "NEOP-A1 / NEOP-B1",
+    "console_name": "SNK Neo Geo Pocket / Pocket Color",
+    "release_year_jp": 1998,
+    "screen_type": "Crisp unlit reflective LCD (8-dir microswitch clicky stick!)",
+    "power_source": "2x AA + CR2032 clock cell",
+    "region_free": "Yes (100% Region-Free; auto-switches EN/JP!)",
+    "collector_highlight": "Legendary clicky thumbstick; Slim NGP Color (NEOP-B2) was Japan-exclusive!"
+  },
+  {
+    "id": "psp-1000",
+    "model_code": "PSP-1000",
+    "console_name": "Sony PlayStation Portable (Fat)",
+    "release_year_jp": 2004,
+    "screen_type": "4.3-inch 480x272 TFT LCD + IR port",
+    "power_source": "1800mAh Li-Ion + 5V 2A barrel (100-240V PSU)",
+    "region_free": "Yes (UMD games region-free)",
+    "collector_highlight": "Heaviest, tank-like build; Ceramic White, Champagne Gold JP exclusives"
+  },
+  {
+    "id": "psp-2000",
+    "model_code": "PSP-2000",
+    "console_name": "Sony PlayStation Portable (Slim & Lite)",
+    "release_year_jp": 2007,
+    "screen_type": "4.3-inch LCD + TV-Out port + 64MB RAM",
+    "power_source": "1200mAh Li-Ion + 5V PSU + USB charging",
+    "region_free": "Yes (UMD games region-free)",
+    "collector_highlight": "Supports component TV output & faster UMD loading with doubled RAM"
+  },
+  {
+    "id": "psp-3000",
+    "model_code": "PSP-3000",
+    "console_name": "Sony PlayStation Portable (Bright)",
+    "release_year_jp": 2008,
+    "screen_type": "High-contrast wide-color-gamut 4.3-inch LCD + built-in mic",
+    "power_source": "1200mAh Li-Ion + 5V PSU",
+    "region_free": "Yes (UMD games region-free)",
+    "collector_highlight": "Best colors & contrast (Vibrant Blue, Radiant Red, Monster Hunter 3rd Matte Black/Gold JP)"
+  }
+]
