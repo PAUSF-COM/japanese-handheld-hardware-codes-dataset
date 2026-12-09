@@ -1,0 +1,18 @@
+{
+  "title": "Japanese Retro Handheld Model Codes Dataset",
+  "id": "quedejapon/japanese-handheld-hardware-codes-dataset",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0"
+    }
+  ],
+  "keywords": [
+    "retro-gaming",
+    "handhelds",
+    "game-boy",
+    "psp",
+    "model-codes",
+    "ntsc-j"
+  ],
+  "description": "Official Japanese model codes (DMG-01, MGB-101 Game Boy Light, CGB-001, AGB-001, AGS-101, HGG-3210, PI-TG6, PSP-1000/2000/3000), screen tech, power & region-free status (EN/ES)."
+}
